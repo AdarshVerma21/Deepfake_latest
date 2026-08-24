@@ -1,0 +1,50 @@
+# --- Secrets & credentials ---
+.env
+.env.*
+*.key
+secrets.toml
+
+# --- Model weights (never commit large binaries) ---
+models/weights/
+*.pt
+*.pth
+*.onnx
+*.ckpt
+
+# --- Data & datasets ---
+data/
+datasets/
+*.mp4
+*.mov
+*.avi
+*.mkv
+!tests/fixtures/*.mp4
+
+# --- Python build artifacts ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+
+# --- Tooling caches ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Streamlit runtime cache ---
+.streamlit/secrets.toml

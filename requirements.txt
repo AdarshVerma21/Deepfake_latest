@@ -1,0 +1,17 @@
+# DeepShield AI - runtime dependencies
+# Tested with Python 3.11 on Streamlit Community Cloud (CPU).
+
+streamlit>=1.36,<2.0
+
+# ML stack (keep torch/torchvision/facenet-pytorch versions in sync)
+torch>=2.2,<2.4
+torchvision>=0.17,<0.19
+facenet-pytorch==2.6.0
+
+# Vision + numerics
+opencv-python-headless>=4.9,<5.0
+pillow>=10.0,<11.0
+numpy>=1.26,<2.0
+
+# Charts (Altair ships with Streamlit but pin for reproducibility)
+altair>=5.0,<6.0
